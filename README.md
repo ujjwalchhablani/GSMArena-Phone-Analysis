@@ -42,8 +42,3 @@ In this phase, we apply machine learning to the smartphone specifications datase
 
 These tasks aim to provide actionable insights for stakeholders in product development and marketing strategies.
 
-## Contributions
-Contributions to GSMarena_PhoneAnalysis are welcome! Please feel free to submit pull requests, report issues, or suggest improvements.
-
-## License
-This project is licensed under the [MIT License](LICENSE). Feel free to use, modify, and distribute the code for your purposes.
